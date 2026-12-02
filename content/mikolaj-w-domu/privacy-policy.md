@@ -5,7 +5,7 @@ draft = false
 noComment = true
 +++
 
-_Aplikacja „Mikołaj w domu” - Ostatnia aktualizacja: 30.11.2026_
+_Aplikacja „Mikołaj w domu” - Ostatnia aktualizacja: 02.12.2026_
 
 [English version](https://mariuszpatek.github.io/code-addict/mikolaj-w-domu/privacy-policy-en/)
 
@@ -18,7 +18,7 @@ Administratorem danych osobowych jest Patek (Mariusz Patek), wydawca aplikacji w
 - Aplikacja działa w całości w Twoim telefonie. Zdjęcia i filmy nie opuszczają telefonu.
 - Nie zakładamy kont i nie mamy serwera, który zbierałby Twoje dane.
 - Aplikacja jest darmowa i wyświetla reklamy Google AdMob. Google zbiera przy tym identyfikator reklamowy i informacje o urządzeniu, w EOG po zapytaniu o zgodę.
-- Wysyłamy anonimowe raporty awarii (Sentry) i proste statystyki użycia (Aptabase), bez zdjęć i bez identyfikatora reklamowego. Wyłączysz je przyciskiem „Anonimowe statystyki” na ekranie startowym.
+- Wysyłamy raporty awarii (Sentry) i proste statystyki użycia (Aptabase), bez zdjęć, bez Twojego imienia i bez identyfikatora reklamowego. Wyłączysz je przyciskiem „Statystyki i raporty błędów” na ekranie startowym (w starszych wersjach aplikacji „Anonimowe statystyki”).
 
 ## Zdjęcia i filmy
 Zdjęcia robione aparatem, wybrane z galerii i nagrane w trybie AR są przetwarzane wyłącznie w telefonie (np. ustawienie Mikołaja na zdjęciu). Zapisują się tylko w galerii Twojego telefonu. Nie wysyłamy ich na żaden serwer, nie przekazujemy reklamodawcom i nie mamy do nich dostępu. Zdjęcie albo film trafia do kogoś innego tylko wtedy, gdy sam naciśniesz „Udostępnij” i wybierzesz aplikację, przez którą chcesz go wysłać. Pliki tymczasowe aplikacja usuwa po zapisaniu albo zamknięciu podglądu.
@@ -47,18 +47,18 @@ My sami nie otrzymujemy od Google danych, które pozwalałyby Cię zidentyfikowa
 
 ## Raporty awarii i statystyki (Sentry, Aptabase)
 Żeby szybko naprawiać błędy, aplikacja wysyła:
-- **raport awarii** (Sentry, Functional Software, Inc.; dane przechowywane w UE, w Niemczech), gdy aplikacja zawiesi się albo zamknie z błędem: miejsce błędu w kodzie, wersję aplikacji, model telefonu i wersję Androida, kilka ostatnich kroków w aplikacji przed błędem;
-- **statystyki użycia** (Aptabase, serwery w UE, w Niemczech): proste zdarzenia, np. „rozpoczęto zdjęcie”, „zapisano film”, „odblokowano odsłonę”, z wersją aplikacji, językiem i wersją systemu.
+- **raport awarii** (Sentry, Functional Software, Inc.; dane przechowywane w UE, w Niemczech), gdy aplikacja zawiesi się albo zamknie z błędem: miejsce błędu w kodzie, wersję aplikacji, model telefonu i wersję Androida, stan telefonu w chwili błędu (np. wolna pamięć, poziom baterii, język, strefa czasowa, rodzaj połączenia), kilka ostatnich kroków w aplikacji przed błędem. Raport ma też losowy identyfikator instalacji aplikacji (dzięki niemu wiemy, ilu instalacji dotyczy błąd; po ponownej instalacji powstaje nowy) i przybliżoną lokalizację: kraj, region i miasto, które Sentry wyznacza z adresu IP. Z tym samym identyfikatorem Sentry dostaje przy uruchomieniu aplikacji krótką informację o sesji (żeby policzyć, jaka część uruchomień kończy się bez awarii), a w ok. 10% uruchomień także czas uruchamiania aplikacji;
+- **statystyki użycia** (Aptabase, serwery w UE, w Niemczech): proste zdarzenia, np. „rozpoczęto zdjęcie”, „zapisano film”, „odblokowano odsłonę”, z wersją aplikacji, językiem, wersją systemu i krajem, który Aptabase ustala z adresu IP.
 
-Nie wysyłamy zdjęć, filmów, obrazu z aparatu, identyfikatora reklamowego ani adresu IP do zapisania (Sentry i Aptabase nie przechowują adresu IP). Aptabase nie tworzy profili użytkowników, a jego identyfikator sesji zmienia się co najmniej co godzinę. Obie usługi są domyślnie włączone; wyłączysz je w każdej chwili przyciskiem „Anonimowe statystyki” na ekranie startowym, wtedy aplikacja nic do nich nie wysyła. Raporty awarii przechowujemy do 30 dni, statystyki w postaci zbiorczej.
+Nie wysyłamy zdjęć, filmów, obrazu z aparatu ani identyfikatora reklamowego. Sentry i Aptabase nie przechowują adresu IP, używają go tylko do ustalenia przybliżonej lokalizacji. Aptabase nie tworzy profili użytkowników, a jego identyfikator sesji zmienia się co najmniej co godzinę. Obie usługi są domyślnie włączone; wyłączysz je w każdej chwili przyciskiem „Statystyki i raporty błędów” na ekranie startowym (w starszych wersjach aplikacji „Anonimowe statystyki”), wtedy aplikacja nic do nich nie wysyła. Raporty awarii przechowujemy do 30 dni, statystyki w postaci zbiorczej.
 
 ## Dane zapisywane w telefonie
-Aplikacja zapisuje w pamięci telefonu datę wygaśnięcia odblokowania dodatkowych odsłon (24 godziny po obejrzeniu reklamy nagradzanej) i ustawienie przycisku „Anonimowe statystyki”. Te informacje nie opuszczają telefonu i znika po odinstalowaniu aplikacji.
+Aplikacja zapisuje w pamięci telefonu datę wygaśnięcia odblokowania dodatkowych odsłon (24 godziny po obejrzeniu reklamy nagradzanej) i ustawienie przycisku „Statystyki i raporty błędów”. Te informacje nie opuszczają telefonu i znika po odinstalowaniu aplikacji.
 
 ## Podstawa prawna i cel
 - Twoja zgoda (art. 6 ust. 1 lit. a RODO) na przechowywanie informacji i dostęp do nich w telefonie oraz na reklamy spersonalizowane, zbierana w formularzu Google.
 - Nasz uzasadniony interes (art. 6 ust. 1 lit. f RODO), czyli utrzymanie darmowej aplikacji z reklam, w zakresie reklam niespersonalizowanych, pomiaru i zapobiegania oszustwom, zgodnie z Twoimi wyborami w formularzu zgody.
-- Nasz uzasadniony interes (art. 6 ust. 1 lit. f RODO), czyli wykrywanie i naprawianie błędów oraz poprawianie aplikacji, w zakresie anonimowych raportów awarii i statystyk. Możesz się sprzeciwić, wyłączając je przyciskiem „Anonimowe statystyki”.
+- Nasz uzasadniony interes (art. 6 ust. 1 lit. f RODO), czyli wykrywanie i naprawianie błędów oraz poprawianie aplikacji, w zakresie raportów awarii i statystyk. Możesz się sprzeciwić, wyłączając je przyciskiem „Statystyki i raporty błędów”.
 
 ## Przekazanie danych poza EOG
 Google może przetwarzać dane reklamowe także w Stanach Zjednoczonych i innych krajach. Google opiera takie przekazania na mechanizmach przewidzianych w RODO (m.in. EU-US Data Privacy Framework i standardowe klauzule umowne).

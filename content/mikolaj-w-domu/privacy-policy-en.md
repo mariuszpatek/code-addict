@@ -5,7 +5,7 @@ draft = false
 noComment = true
 +++
 
-_The "Santa at Home" app (Polish name: "Mikołaj w domu") - Last updated: 30.11.2026_
+_The "Santa at Home" app (Polish name: "Mikołaj w domu") - Last updated: 02.12.2026_
 
 [Polska wersja](https://mariuszpatek.github.io/code-addict/mikolaj-w-domu/privacy-policy/)
 
@@ -18,7 +18,7 @@ The controller of your personal data is Patek (Mariusz Patek), the developer tha
 - The app works entirely on your phone. Photos and videos never leave your phone.
 - We do not create accounts and we have no server that collects your data.
 - The app is free and shows Google AdMob ads. Google collects the advertising ID and device information for this, and asks for consent in the EEA.
-- We send anonymous crash reports (Sentry) and simple usage statistics (Aptabase), without photos and without the advertising ID. You can turn them off with the "Anonymous statistics" button on the start screen.
+- We send crash reports (Sentry) and simple usage statistics (Aptabase), without photos, without your name and without the advertising ID. You can turn them off with the "Statistics and crash reports" button on the start screen ("Anonymous statistics" in older versions of the app).
 
 ## Photos and videos
 Photos taken with the camera, chosen from your gallery or recorded in AR mode are processed only on your phone (for example placing Santa in the photo). They are saved only to your phone's gallery. We do not send them to any server, we do not share them with advertisers, and we have no access to them. A photo or video reaches someone else only if you tap "Share" yourself and pick the app you want to send it with. The app deletes temporary files after saving or when you close the preview.
@@ -47,18 +47,18 @@ We do not receive from Google any data that identifies you. We only see aggregat
 
 ## Crash reports and statistics (Sentry, Aptabase)
 To fix bugs quickly, the app sends:
-- **a crash report** (Sentry, Functional Software, Inc.; data stored in the EU, in Germany) when the app freezes or closes with an error: where in the code the error happened, the app version, phone model and Android version, and the last few steps in the app before the error;
-- **usage statistics** (Aptabase, servers in the EU, in Germany): simple events such as "photo started", "video saved" or "scene unlocked", with the app version, language and system version.
+- **a crash report** (Sentry, Functional Software, Inc.; data stored in the EU, in Germany) when the app freezes or closes with an error: where in the code the error happened, the app version, phone model and Android version, the state of the phone at the time of the error (such as free memory, battery level, language, time zone and connection type), and the last few steps in the app before the error. The report also contains a random identifier of the app installation (it tells us how many installs an error affects; a reinstall creates a new one) and an approximate location: the country, region and city that Sentry works out from the IP address. With the same identifier, Sentry also receives a short session notice when the app starts (to count what share of app starts end without a crash) and, in about 10% of starts, how long the app took to start;
+- **usage statistics** (Aptabase, servers in the EU, in Germany): simple events such as "photo started", "video saved" or "scene unlocked", with the app version, language, system version and the country that Aptabase works out from the IP address.
 
-We don't send photos, videos, camera images or the advertising ID, and the IP address is not stored (Sentry and Aptabase don't keep it). Aptabase builds no user profiles and its session identifier changes at least every hour. Both services are on by default; you can turn them off at any time with the "Anonymous statistics" button on the start screen, and then the app sends nothing to them. We keep crash reports for up to 30 days and statistics in aggregate form.
+We don't send photos, videos, camera images or the advertising ID. Sentry and Aptabase don't store the IP address; they only use it to work out the approximate location. Aptabase builds no user profiles and its session identifier changes at least every hour. Both services are on by default; you can turn them off at any time with the "Statistics and crash reports" button on the start screen ("Anonymous statistics" in older versions of the app), and then the app sends nothing to them. We keep crash reports for up to 30 days and statistics in aggregate form.
 
 ## Data stored on your phone
-The app stores on your phone the time when the unlock of extra scenes expires (24 hours after you watch a rewarded ad) and the setting of the "Anonymous statistics" button. This information never leaves your phone and is removed when you uninstall the app.
+The app stores on your phone the time when the unlock of extra scenes expires (24 hours after you watch a rewarded ad) and the setting of the "Statistics and crash reports" button. This information never leaves your phone and is removed when you uninstall the app.
 
 ## Legal basis and purpose
 - Your consent (Art. 6(1)(a) GDPR) to storing and accessing information on your phone and to personalised ads, collected in Google's consent form.
 - Our legitimate interest (Art. 6(1)(f) GDPR) in funding a free app with ads, for non-personalised ads, measurement and fraud prevention, in line with your choices in the consent form.
-- Our legitimate interest (Art. 6(1)(f) GDPR) in finding and fixing bugs and improving the app, for anonymous crash reports and statistics. You can object by turning them off with the "Anonymous statistics" button.
+- Our legitimate interest (Art. 6(1)(f) GDPR) in finding and fixing bugs and improving the app, for crash reports and statistics. You can object by turning them off with the "Statistics and crash reports" button.
 
 ## Transfers outside the EEA
 Google may also process advertising data in the United States and other countries. Google relies on the transfer mechanisms provided by the GDPR (including the EU-US Data Privacy Framework and standard contractual clauses).
