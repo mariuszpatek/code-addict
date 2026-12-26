@@ -1,11 +1,11 @@
 +++
 title = 'Privacy Policy - New Year Countdown AR'
-date = '2026-12-13'
+date = '2026-12-26'
 draft = false
 noComment = true
 +++
 
-_The "New Year Countdown AR" app (Polish name: "Odliczanie do Nowego Roku AR", package pl.patek.newyearcountdown) - Last updated: 13.12.2026_
+_The "New Year Countdown AR" app (Polish name: "Odliczanie do Nowego Roku AR", package pl.patek.newyearcountdown) - Last updated: 26.12.2026_
 
 [Polska wersja](https://mariuszpatek.github.io/code-addict/new-year-countdown/privacy-policy/)
 
@@ -21,7 +21,9 @@ The controller of your personal data is Patek (Mariusz Patek), the developer tha
 - We send crash reports (Sentry) and simple usage statistics (Aptabase), without photos, without your name and without the advertising ID. You can turn them off with the "Statistics and crash reports" button on the start screen.
 
 ## Photos and videos
-Photos taken with the camera, chosen from your gallery or recorded in AR mode are processed only on your phone (for example placing the penguin in the photo). They are saved only to your phone's gallery. We do not send them to any server, we do not share them with advertisers, and we have no access to them. A photo or video reaches someone else only if you tap "Share" yourself and pick the app you want to send it with. The app deletes temporary files after saving or when you close the preview.
+Photos taken with the camera, chosen from your gallery or recorded in AR mode are processed only on your phone (for example placing the penguin in the photo). They are saved only to your phone's gallery. We do not send them to any server, we do not share them with advertisers, and we have no access to them. A photo or video reaches someone else only if you tap "Share" yourself and pick the app you want to send it with. The app deletes its cached copy of a photo chosen from the gallery or taken with the camera as soon as the photo is loaded, and other temporary files after saving or when you close the preview. The copy prepared for the app you share a file with, and any files left after the app was closed unexpectedly, are deleted the first time you open the app more than a day later.
+
+**Greeting card.** The app puts the card together on your phone, with or without a photo. Your greeting and signature leave the phone only as part of the card image, and only if you send it yourself. The app does not store them anywhere other than in that image and does not include them in statistics or crash reports. Statistics only show that a card was opened, saved or shared, and the number of its design.
 
 Permissions: camera (live preview and photo), saving to the gallery, internet access (ads and Google Play Services for AR) and the advertising ID (the AD_ID permission added by Google's ads SDK). The app does not use the microphone or GPS location.
 
@@ -31,7 +33,7 @@ On phones that support it, the party penguin and the decorations stand on your f
 When a person stands in front of the camera, the app works out their outline so that they can appear in front of the penguin instead of behind it. This uses Google ML Kit (selfie segmentation), which runs on your phone: the camera image is not sent anywhere. ML Kit itself sends Google diagnostic and usage data that contains no images: device information (such as model and Android version), app information, a per-installation identifier, performance metrics and error codes. Details: https://developers.google.com/ml-kit/android-data-disclosure
 
 ## Ads (Google AdMob)
-The app is free thanks to Google AdMob ads (Google Ireland Limited and Google LLC). We show: a banner at the bottom of the start screen and of the photo or video preview, a full-screen ad after you save a photo or video and when you leave the preview (at most once a minute), an ad when you return to the app after a longer break, and a rewarded ad when you choose to unlock premium scenes, hanging decorations and extra balloon colours for 24 hours. There are no ads during the AR preview. Ads are limited to content suitable for everyone (rating G).
+The app is free thanks to Google AdMob ads (Google Ireland Limited and Google LLC). We show: a banner at the bottom of the start screen, the photo or video preview and the card screen, a full-screen ad when you leave the preview, the photo editor or the card after saving (at most once a minute), an ad when you return to the app after a longer break, and a rewarded ad when you choose to unlock premium scenes, hanging decorations and extra balloon colours for 24 hours. There are no ads during the AR preview. Ads are limited to content suitable for everyone (rating G).
 
 To show ads, measure them and prevent fraud, the AdMob SDK on your phone collects and sends to Google, among other things:
 - the device advertising ID (Android Advertising ID),
@@ -48,12 +50,15 @@ We do not receive from Google any data that identifies you. We only see aggregat
 ## Crash reports and statistics (Sentry, Aptabase)
 To fix bugs quickly, the app sends:
 - **a crash report** (Sentry, Functional Software, Inc.; data stored in the EU, in Germany) when the app freezes or closes with an error: where in the code the error happened, the app version, phone model and Android version, the state of the phone at the time of the error (such as free memory, battery level, language, time zone and connection type), and the last few steps in the app before the error. The report also contains a random identifier of the app installation (it tells us how many installs an error affects; a reinstall creates a new one) and an approximate location: the country, region and city that Sentry works out from the IP address. With the same identifier, Sentry also receives a short session notice when the app starts (to count what share of app starts end without a crash) and, in about 10% of starts, how long the app took to start;
-- **usage statistics** (Aptabase, servers in the EU, in Germany): simple events such as "photo started", "video saved" or "scene unlocked", with the app version, language, system version and the country that Aptabase works out from the IP address.
+- **usage statistics** (Aptabase, servers in the EU, in Germany): simple events such as "photo started", "video saved" or "scene unlocked" (for a photo or video also which scene it was, front or back camera, and whether the self-timer was used), with the app version, language, system version and the country that Aptabase works out from the IP address.
 
-We don't send photos, videos, camera images or the advertising ID. Sentry and Aptabase don't store the IP address; they only use it to work out the approximate location. Aptabase builds no user profiles and its session identifier changes at least every hour. Both services are on by default; you can turn them off at any time with the "Statistics and crash reports" button on the start screen, and then the app sends nothing to them. We keep crash reports for up to 30 days and statistics in aggregate form.
+We don't send photos, videos, cards, your greeting and signature, camera images or the advertising ID. Sentry and Aptabase don't store the IP address; they only use it to work out the approximate location. Aptabase builds no user profiles and its session identifier changes at least every hour. Both services are on by default; you can turn them off at any time with the "Statistics and crash reports" button on the start screen, and then the app sends nothing to them. We keep crash reports for up to 30 days and statistics in aggregate form.
+
+## Request for a rating
+After you save a photo, a video or a card, the Google Play rating window may sometimes appear. It is shown and handled by Google under its own privacy policy. The app does not learn whether you left a rating or what it was.
 
 ## Data stored on your phone
-The app stores on your phone the time when the unlock expires (24 hours after you watch a rewarded ad), its settings (sound, confetti, fireworks, the "Statistics and crash reports" button) and, for 10 minutes, the arrangement of decorations in the room together with the name on the gift tag, so that it survives switching the camera and watching an ad. This information never leaves your phone and is removed when you uninstall the app.
+The app stores on your phone the time when the unlock expires (24 hours after you watch a rewarded ad), a note that something has already been saved in it, the date of the last request for a rating and the app version it appeared in, its settings (sound, confetti, fireworks, the "Statistics and crash reports" button) and, for 10 minutes, the arrangement of decorations in the room together with the name on the gift tag, so that it survives switching the camera and watching an ad. This information never leaves your phone and is removed when you uninstall the app.
 
 ## Legal basis and purpose
 - Your consent (Art. 6(1)(a) GDPR) to storing and accessing information on your phone and to personalised ads, collected in Google's consent form.
