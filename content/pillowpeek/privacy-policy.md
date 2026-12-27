@@ -75,6 +75,9 @@ Google może przetwarzać dane reklamowe także w Stanach Zjednoczonych i innych
 ## Twoje prawa
 Masz prawo dostępu do danych, ich sprostowania, usunięcia, ograniczenia przetwarzania, sprzeciwu, przenoszenia danych oraz cofnięcia zgody w dowolnym momencie (bez wpływu na zgodność z prawem wcześniejszego przetwarzania). Zgodę na reklamy cofniesz przyciskiem „Ustawienia prywatności reklam”. Możesz też złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych (uodo.gov.pl).
 
+## Wybór dotyczący prywatności w USA
+W stanach USA, które mają własne przepisy o prywatności (na przykład Kalifornia, Kolorado, Teksas i Wirginia), przekazywanie Google identyfikatora reklamowego i podobnych danych na potrzeby reklam spersonalizowanych może być uznane za „sprzedaż” lub „udostępnianie” danych albo za reklamę ukierunkowaną. Za same dane nigdy nie dostajemy pieniędzy. Możesz w każdej chwili zrezygnować: dotknij „Ustawienia prywatności reklam” w ustawieniach na ekranie startowym i wybierz opcję „Don't sell or share my data”. Google nie użyje wtedy tych danych do reklam spersonalizowanych w aplikacji. Masz też prawo wiedzieć, jakie dane są zbierane, poprawić je lub usunąć i nie być gorzej traktowanym za korzystanie z tych praw. Napisz na patek.android@gmail.com. Świadomie nie sprzedajemy ani nie udostępniamy danych osób poniżej 16 lat.
+
 ## Dzieci
 Aplikacja jest przeznaczona dla rodziców i innych dorosłych. Nie jest skierowana do dzieci. Film z pokoju dziecka i imię na kartce zostają w telefonie.
 

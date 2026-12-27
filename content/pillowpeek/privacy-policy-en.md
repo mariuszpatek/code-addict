@@ -75,6 +75,9 @@ Google may also process advertising data in the United States and other countrie
 ## Your rights
 You have the right to access your data, to rectify it, to have it erased, to restrict processing, to object, to data portability and to withdraw consent at any time (without affecting the lawfulness of processing before withdrawal). You can withdraw consent to ads with the "Ad privacy settings" button. You can also lodge a complaint with the Polish supervisory authority, the President of the Personal Data Protection Office (Prezes Urzędu Ochrony Danych Osobowych, uodo.gov.pl).
 
+## Your privacy choices in the USA
+In US states with their own privacy laws (for example California, Colorado, Texas and Virginia), sending the advertising ID and similar data to Google for personalised ads may count as "selling" or "sharing" personal information, or as targeted advertising. We never receive money for your data itself. You can opt out at any time: tap "Ad privacy settings" in the settings on the start screen and choose "Don't sell or share my data". Google then does not use this data for personalised ads in the app. You also have the right to know what data is collected, to have it corrected or deleted, and not to be treated worse for using these rights. Write to patek.android@gmail.com. We do not knowingly sell or share data of people under 16.
+
 ## Children
 The app is intended for parents and other adults. It is not directed at children. The video of the child's room and the name on the card stay on the phone.
 
