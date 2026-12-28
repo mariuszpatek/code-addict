@@ -1,11 +1,13 @@
 +++
 title = 'Privacy Policy - Doodlebody'
-date = '2026-12-27'
+date = '2026-12-28'
 draft = false
 noComment = true
+noTracking = true
+pageLang = 'en'
 +++
 
-_The "Doodlebody" app - Effective date: December 27, 2026 - Last updated: December 27, 2026_
+_The "Doodlebody" app - Effective date: December 28, 2026 - Last updated: December 28, 2026_
 
 [Polska wersja](https://mariuszpatek.github.io/code-addict/doodlebody/privacy-policy/) | [Terms of service](https://mariuszpatek.github.io/code-addict/doodlebody/terms-en/)
 
@@ -19,7 +21,8 @@ The controller of your personal data is Patek (Mariusz Patek), the developer tha
 Mariusz Patek is also the person in charge of protecting personal information. Write to the same address about anything in this policy.
 
 ## In short
-- The camera picture is processed only on your phone. We never upload it, and we never upload your drawings or videos.
+- The camera picture is processed only on your phone. We never upload it, and we never upload your drawings, your videos or the points the app measures on your face, hand or body.
+- Before the first game with body moves, the app tells you what it measures and asks for your agreement. You can draw with a finger instead.
 - Every finished round is saved as a video in your phone's gallery. Videos of camera rounds show the person who draws.
 - Crash reports (Sentry) and simple usage statistics (Aptabase) are two separate choices. Both are off until you agree, and you can change your mind at any time.
 - We collect neither in the United Kingdom. Where the law requires apps to check age, we collect neither from people under 18.
@@ -28,14 +31,25 @@ Mariusz Patek is also the person in charge of protecting personal information. W
 ## Camera
 The game uses the camera to follow your nose, head, hand, elbow, knee or foot. The camera runs only during the warm-up and while a round lasts. It is the front camera, or the rear one if your phone has no front camera.
 
-The app looks for points in the picture, such as the tip of your nose, your lips, a fingertip or a knee, and draws a line from them. This happens on your phone, picture by picture. The app does not recognise who you are, does not create a face template, and does not save these points or send them anywhere. Only the line you drew remains.
+The app looks for points in the picture, such as the tip of your nose, your lips, a fingertip or a knee, and draws a line from them. This happens on your phone, picture by picture. The app does not recognize who you are, does not create a face template, and does not save these points as data or send them anywhere. What remains is the line you drew. In the video you can also see small dots and a thin line that show where the pen was and which point it followed, for example the tip of your nose.
+
+Before the first game with body moves, the app shows two separate screens. The first one asks you to make some space. The second one, "Before we turn on the camera", says what the app measures and asks for your agreement. Only then does Android ask about access to the camera. Once you confirm a screen, it does not come back.
 
 Tracking uses Google's MediaPipe library, which runs on the phone. The library can send Google its own usage statistics, so we removed from the app the component that sends them.
 
-In the "Finger" mode the app does not use the camera and does not need permission for it.
+In the "Finger" mode the app does not use the camera and does not need permission for it. It does not show these two screens either.
+
+## Face, hand and body measurements (biometric notice)
+Some laws, for example in Illinois, Texas, Washington and Colorado, have special rules for scans of face or hand geometry. To follow your moves, the app measures points on your face, hand or body in the camera picture. We do not use these points to identify anyone.
+- **Purpose**: only to draw on the screen and to tell when you lift the pen.
+- **Retention and deletion**: the points exist only in the phone's working memory while the game is running. New ones replace them all the time, and they are gone at the latest when you close the game. They are never saved as data. Of these points, the video in your gallery shows only the one that led the pen, as a small dot.
+- **Sharing**: the points never leave your phone. We do not receive, sell, lease, trade or share them, or profit from them.
+- **Your choice**: the app asks for your agreement before it turns on the camera for the first time. You can always draw with a finger instead. If you change your mind, choose the "Finger" mode or take the camera permission away from the app in the phone's settings.
+
+If this ever changes, we will update this policy and ask for your consent first.
 
 ## Videos and pictures
-When a round ends, the app saves a short video without sound to your phone's gallery, in the folder Movies/Doodlebody. This happens automatically after every finished round, guessed or not, in both modes. In a round played with the camera, the video shows the camera picture: the person who draws and whatever is behind them. In a finger round it shows only the drawing. If you stop a round or leave the app before the round ends, no video is saved.
+When a round ends, the app saves a short video without sound to your phone's gallery, in the folder Movies/Doodlebody. This happens automatically after every finished round, guessed or not, in both modes. In a round played with the camera, the video shows the camera picture: the person who draws and whatever is behind them. In a finger round it shows only the drawing. If you stop a round or leave the app before the round and its short closing screen end, no video is saved. The same happens if the phone cannot record the video.
 
 The picture of the exhibition is saved in Pictures/Doodlebody when you tap "Share exhibition".
 
@@ -85,10 +99,10 @@ Reports and statistics never contain the camera picture, tracking points, drawin
 ## Age check where the law requires it
 In some places, such as Texas and, from January 2027, California, the law requires apps to ask the app store about the user's age range. When the app starts, it first asks the Google Play app on your phone whether such a law applies where you are. Google Play may use the internet for this. If there is no such law, we do not ask for your age.
 
-If such a law applies, the app asks Google Play for your age range. Google Play tells us only a range, such as 16 to 17 or 18 and over. We do not get your date of birth, your name or any document. Then:
+If such a law applies, the app asks Google Play for your age range. From the answer it reads only a range, such as 16 to 17 or 18 and over. It does not get your date of birth, your name or any document. Then:
 - **18 or over**: the app asks you about crash reports and statistics, like everyone else.
 - **Under 18**: the game works the same, but the app does not ask, does not show the switches and sends nothing. If you agreed earlier, it removes that consent, any unsent reports and the installation identifier.
-- **Age unknown, or no answer from Google Play**: the app sends nothing for now. It tries again when you come back to the game, at most three times in total until you start the game again, and then the next time you start it. If you agreed earlier, your choice is kept, but it has no effect until the app gets an answer.
+- **Age unknown, or no answer from Google Play**: the app sends nothing for now. It tries again when you come back to the game, at most three times in total until you start the game again, and then the next time you start it. If you agreed earlier, your choice is kept, but it has no effect until the app gets an answer. Errors from that time are not sent later either.
 
 The app never saves the age range and never sends it anywhere, not to us, Sentry or Aptabase. It keeps on your phone only a yes-or-no decision, whether it may ask you about reports and statistics, and the date of that decision. It uses the decision for up to a year and then asks Google Play again. If you turn 18 sooner and want to be asked, reinstall the app.
 
@@ -111,29 +125,39 @@ If the app is not allowed to ask you, or does not know yet, it shows only the sw
 Withdrawing consent does not affect the lawfulness of what was sent before.
 
 ## Data stored on your phone
-The app remembers your settings (brush, colors, line width, chosen body parts, twists, mode, sound), your best scores, whether you have seen the instructions, and your two answers: about crash reports, with the time you gave it, and about statistics. Where the law requires an age check, it also remembers the yes-or-no decision described above and its date, but never your age. We do not receive this information. The app is excluded from Android cloud backup and from copying data to a new phone. Uninstalling the app removes the data from your phone.
+The app remembers your settings (brush, colors, line width, chosen body parts, twists, mode, sound), your best scores, whether you have seen the instructions and the notice about making space, the date you agreed to the camera with the version number of that text, and your two answers: about crash reports, with the time you gave it (or, if reports were paused for a while, the time they were resumed), and about statistics. With these two answers it keeps the version number of the question. For each of the two that you agreed to, it also keeps the date of your agreement, until you turn that switch off. Where the law requires an age check, it also remembers the yes-or-no decision described above and its date, but never your age. We do not receive this information. The app is excluded from Android cloud backup and from copying data to a new phone. Uninstalling the app removes the data from your phone.
 
 ## Legal basis and purpose
 - Your consent (Art. 6(1)(a) GDPR), including consent to storing and reading information on your phone: crash reports and statistics, so that we can find and fix errors and improve the game. Giving consent is voluntary.
 - Our legitimate interest (Art. 6(1)(f) GDPR) in following the law of the place where you play and in not collecting data that we should not collect: the age check and the check for the United Kingdom. We do both only on your phone and receive nothing from them.
-- Our legitimate interest (Art. 6(1)(f) GDPR) in answering messages and complaints: your address and what you write, if you contact us.
+- Our legitimate interest (Art. 6(1)(f) GDPR) in answering messages and complaints: your address and what you write, if you contact us. If you report an injury, we use what you tell us about your health only to deal with the report and, where needed, to establish or defend legal claims (Art. 9(2)(f) GDPR).
+
+The app also asks for your agreement before it measures points in the camera picture (see "Face, hand and body measurements"). This happens only on your phone, and we do not receive these points.
 
 The app decides by itself only whether it may ask you about reports and statistics. This does not change the game. We make no automated decisions that have legal or similarly significant effects on you.
 
 ## Who receives the data
-Sentry and Aptabase process the data on our behalf and only to provide these services to us. We do not sell personal data or share it with advertisers. If you write to us, your message reaches us through Gmail, a Google service.
+Sentry and Aptabase process the data on our behalf, to provide these services to us. Sentry may also use technical data that does not identify anyone to improve its own service. We do not sell personal data or share it with advertisers. If you write to us, your message reaches us through Gmail, a Google service.
 
 The app is distributed by Google Play. Google processes data about downloads and use of the store under its own policy and shows us summary statistics and technical data about crashes: https://policies.google.com/privacy
 
+This page is hosted on GitHub Pages. GitHub logs visitors' IP addresses for security.
+
+## Tracking and "Do Not Track"
+We do not track you across other companies' apps or websites, and we do not let anyone else do so through this app. The app therefore works the same whether or not your browser or device sends a "Do Not Track" or similar signal.
+
 ## Transfers outside the EEA
-Statistics are processed in the EU. Crash reports are stored in the EU, but Sentry is a US company and may also process data in the United States. Google may also process messages sent to us there. Such transfers are based on the EU-US Data Privacy Framework and, where it does not apply, on standard contractual clauses.
+Statistics are processed in the EU. Crash reports are stored in the EU, but Sentry is a US company and may also process data in the United States. Google may also process messages sent to us there. Such transfers are based on the EU-US Data Privacy Framework and, where it does not apply, on standard contractual clauses. You can ask us for a copy of these clauses.
 
 If you live outside the EEA, for example in Canada, Australia, New Zealand or the USA, the reports and statistics you agree to leave your country and are stored in Germany.
+
+## How we protect data
+Reports and statistics are sent over an encrypted connection (HTTPS). We collect as little as we can, and crash reports are deleted after 30 days at the latest. On our side, only the developer of the game has access to reports and statistics. Sentry and Aptabase store them on our behalf.
 
 ## How long we keep data
 - Crash reports: up to 30 days.
 - Statistics: up to 5 years, without data that would let us identify you.
-- Messages you send us: for as long as it takes to deal with your matter.
+- Messages you send us: for as long as it takes to deal with your matter. If you report an accident or injury, we keep the personal data from that report for 5 years at most.
 - Camera picture, drawings and videos: we do not have them.
 
 ## Deleting your data
@@ -149,7 +173,7 @@ If you think we handle personal data wrongly, write to patek.android@gmail.com. 
 
 You can also complain to a data protection authority. Ours is the Polish one: the President of the Personal Data Protection Office (Prezes Urzędu Ochrony Danych Osobowych, uodo.gov.pl). You can also turn to the authority where you live, for example:
 - Ireland: Data Protection Commission (dataprotection.ie),
-- United Kingdom: Information Commissioner's Office, ICO (ico.org.uk),
+- United Kingdom: Information Commission, ICO (ico.org.uk),
 - Canada: Office of the Privacy Commissioner, OPC (priv.gc.ca), and in Quebec the Commission d'accès à l'information (cai.gouv.qc.ca),
 - Australia: Office of the Australian Information Commissioner (oaic.gov.au),
 - New Zealand: Office of the Privacy Commissioner (privacy.org.nz),
@@ -162,10 +186,12 @@ We made the game for people aged 16 and over, and it is not directed at children
 
 Age matters for data. Please agree to crash reports and statistics only if you are at least 16. Where the law requires an age check, we do not collect them from anyone under 18. We do not knowingly collect data from people under 16. If you think that a child has agreed, turn the switches off and write to us, and we will help you delete the crash reports.
 
+We use the random installation and session identifiers only to find errors and to count how the game is used. We never use them to contact anyone, to show ads or to build a profile of a person, and we do not combine them with other data.
+
 If younger people play with you at home, we suggest that an adult runs the game and decides whether to keep or share videos in which they appear.
 
 ## Changes to this policy
-If the app starts to process data differently, we will update this page and the date at the top. If a change goes beyond what you agreed to, the app will ask you again.
+If the app starts to process data differently, we will update this page and the date at the top. If a change goes beyond what you agreed to, the app will ask you again. When the text of the question about crash reports and statistics changes in an important way, your earlier answers stop counting. The app then sends nothing until you agree again.
 
 ## Contact
 patek.android@gmail.com

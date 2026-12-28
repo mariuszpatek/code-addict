@@ -1,11 +1,13 @@
 +++
 title = 'Regulamin - Doodlebody'
-date = '2026-12-27'
+date = '2026-12-28'
 draft = false
 noComment = true
+noTracking = true
+pageLang = 'pl'
 +++
 
-_Aplikacja „Doodlebody” - Obowiązuje od: 27.12.2026 - Ostatnia aktualizacja: 27.12.2026_
+_Aplikacja „Doodlebody” - Obowiązuje od: 28.12.2026 - Ostatnia aktualizacja: 28.12.2026_
 
 [English version](https://mariuszpatek.github.io/code-addict/doodlebody/terms-en/) | [Polityka prywatności](https://mariuszpatek.github.io/code-addict/doodlebody/privacy-policy/)
 
@@ -39,17 +41,17 @@ Gra nic nie kosztuje. Żeby grać, nie musisz się zgadzać na raporty awarii an
 Internet jest potrzebny do pobrania gry, do aktualizacji i do wysyłania filmów. Zainstalowana gra działa bez internetu. Na niektórych telefonach śledzenie ruchu może nie działać albo Cię gubić. Wtedy możesz rysować palcem.
 
 ## Wiek
-Grę zrobiliśmy dla osób, które mają co najmniej 16 lat, ale nikomu nie blokujemy gry z powodu wieku. Jeśli nie masz jeszcze 18 lat, porozmawiaj przed grą z rodzicem albo opiekunem i pokaż mu ten regulamin. Nie egzekwujemy regulaminu wobec osób poniżej 18 lat.
+Grę zrobiliśmy dla osób, które mają co najmniej 16 lat, ale nikomu nie blokujemy gry z powodu wieku. Jeśli nie masz jeszcze 18 lat albo według prawa swojego kraju jesteś jeszcze osobą niepełnoletnią, porozmawiaj przed grą z rodzicem albo opiekunem i pokaż mu ten regulamin. Nie egzekwujemy regulaminu wobec osób poniżej 18 lat.
 
 ## Graj bezpiecznie
-- Zrób wokół siebie miejsce. Uważaj na meble, szkło, schody, zwierzęta i inne osoby.
+- Zrób wokół siebie miejsce. Uważaj na meble, szkło, schody, zwierzęta i inne osoby. Zanim się cofniesz, spójrz za siebie.
 - Ustaw telefon tak, żeby nie spadł.
 - Nie graj w czasie chodzenia ani prowadzenia pojazdu, ani tam, gdzie musisz uważać na otoczenie.
-- Wybieraj ruchy, które Ci odpowiadają. Jeśli coś Cię boli albo kręci Ci się w głowie, przerwij. Zawsze możesz rysować palcem.
+- Wybieraj ruchy, które Ci odpowiadają. Jeśli coś Cię boli albo kręci Ci się w głowie, przerwij. Zawsze możesz rysować palcem. Po alkoholu też wybierz palec.
 - Jeśli grają z Wami dzieci, niech będzie przy nich ktoś dorosły.
 
 ## Szanuj innych
-Na filmie z rundy z aparatem widać osobę, która rysuje, i to, co jest za nią. Zanim go wyślesz albo opublikujesz, zapytaj o zgodę osoby, które na nim widać. W przypadku dziecka zapytaj rodzica albo opiekuna. Nie używaj gry do łamania prawa, do ośmieszania innych ani do nagrywania ludzi bez ich wiedzy.
+Na filmie z rundy z aparatem widać osobę, która rysuje, i to, co jest za nią. Zanim go wyślesz albo opublikujesz, zapytaj o zgodę osoby, które na nim widać. W przypadku dziecka zapytaj rodzica albo opiekuna. Nie używaj gry do łamania prawa, do ośmieszania innych ani do nagrywania ludzi bez ich wiedzy. Nie wprowadzaj do gry treści bezprawnych.
 
 ## Twoje rysunki i filmy
 Rysunki i filmy należą do Ciebie. Nie mamy do nich żadnych praw, nie dostajemy ich i nie możemy ich używać. Możesz je wysyłać i publikować, także na kanale, który zarabia. Osoby widoczne na filmie nadal mają prawo do swojego wizerunku.
@@ -57,14 +59,16 @@ Rysunki i filmy należą do Ciebie. Nie mamy do nich żadnych praw, nie dostajem
 Nie odzyskamy plików, które usuniesz, dlatego zrób kopię filmów, które chcesz zachować.
 
 ## Korzystanie z gry
-Możesz zainstalować grę na swoich telefonach i używać jej bezpłatnie, w domu, na imprezach i innych spotkaniach, tak długo, jak chcesz. Ta licencja jest niewyłączna. Nie możesz jej sprzedać ani przekazać komuś innemu. Każdy może pobrać grę dla siebie.
+Umowę o korzystanie z gry zawierasz z nami, gdy instalujesz grę. Trwa, dopóki jej nie odinstalujesz.
 
-Gra, jej nazwa, ikona i grafika należą do nas albo do osób, które pozwoliły nam ich używać. Nie sprzedawaj gry, nie publikuj jej zmienionych kopii i nie podawaj się za jej twórcę. Nie ogranicza to tego, na co pozwalają Ci przepisy albo licencje otwartych bibliotek użytych w grze.
+Możesz zainstalować grę na swoich telefonach i używać jej bezpłatnie na całym świecie, w domu, na imprezach i innych spotkaniach, tak długo, jak chcesz. Ta licencja jest niewyłączna. Nie możesz jej sprzedać ani przekazać komuś innemu. Każdy może pobrać grę dla siebie.
+
+Mamy prawa do gry albo pozwolenie na używanie jej części. Część rysunków powstała z pomocą AI. Nie sprzedawaj gry, nie publikuj jej zmienionych kopii i nie podawaj się za jej twórcę. Nie ogranicza to tego, na co pozwalają Ci przepisy albo licencje otwartych bibliotek użytych w grze. Listę tych bibliotek i ich licencje znajdziesz w grze, pod przyciskiem „i”.
 
 ## Aktualizacje
 Aktualizacje publikujemy w Google Play. Niektóre naprawiają błędy i problemy z bezpieczeństwem albo dbają o to, żeby gra działała zgodnie z opisem. Dostarczamy je tak długo, jak możesz tego rozsądnie oczekiwać, a w opisie aktualizacji piszemy, do czego służą. Jeśli nie zainstalujesz takiej aktualizacji w rozsądnym czasie, gra może przestać działać poprawnie albo bezpiecznie. Nie odpowiadamy wtedy za problemy, które wynikają tylko z braku aktualizacji.
 
-Inne aktualizacje mogą dodawać albo zmieniać funkcje, na przykład dlatego, że mamy nowe pomysły albo zmienił się Android lub prawo. Aktualizacje są bezpłatne. Automatyczne aktualizacje możesz wyłączyć w Google Play.
+Inne aktualizacje mogą dodawać albo zmieniać funkcje, gdy zmieni się Android, Google Play lub prawo, gdy wymaga tego bezpieczeństwo albo żeby gra działała lepiej lub była wygodniejsza. O ważnych zmianach piszemy w opisie aktualizacji. Nie musisz ich instalować i możesz zostać przy swojej wersji, dopóki działa na Twoim telefonie. Aktualizacje są bezpłatne. Automatyczne aktualizacje możesz wyłączyć w Google Play.
 
 Możemy kiedyś przestać rozwijać grę albo wycofać ją z Google Play. Kopii w Twoim telefonie nie wyłączymy.
 
@@ -79,7 +83,7 @@ Jeśli jesteś konsumentem w Unii Europejskiej, prawo może Cię chronić, gdy g
 Konsumenci w innych krajach, na przykład w Wielkiej Brytanii, Australii, Nowej Zelandii albo Kanadzie, mogą mieć inne prawa według swoich przepisów. Regulamin ich nie ogranicza.
 
 ## Nasza odpowiedzialność
-Odpowiadamy za grę na ogólnych zasadach prawa. Nic w tym regulaminie nie wyłącza ani nie ogranicza naszej odpowiedzialności za szkodę wyrządzoną umyślnie albo przez rażące niedbalstwo, za szkodę na osobie ani żadnej innej odpowiedzialności, której według prawa wyłączyć lub ograniczyć nie wolno. Dotyczy to także Twoich praw konsumenta.
+Odpowiadamy za grę na ogólnych zasadach prawa. Nic w tym regulaminie nie wyłącza ani nie ogranicza naszej odpowiedzialności za szkodę wyrządzoną umyślnie albo przez rażące niedbalstwo, za szkodę na osobie ani żadnej innej odpowiedzialności, której według prawa wyłączyć lub ograniczyć nie wolno. Dotyczy to także Twoich praw konsumenta. Tak samo jest z odpowiedzialnością za szkodę wyrządzoną przez wadliwy produkt, w zakresie, w jakim przewiduje ją prawo.
 
 Nie możemy obiecać, że gra zadziała na każdym telefonie i nigdy się nie pomyli. Nie mamy wpływu na to, jak działa Google Play i Twój telefon, ani na to, co inni zrobią z filmem, który im wyślesz.
 
@@ -91,15 +95,19 @@ Jeśli prawo daje Ci 14 dni na odstąpienie od umowy zawartej przez internet, mo
 ## Reklamacje
 Reklamacje wysyłaj na adres patek.android@gmail.com. Napisz, co się stało i czego oczekujesz. Odpowiadamy e-mailem w ciągu 14 dni od otrzymania reklamacji. Skargi dotyczące danych osobowych opisuje [polityka prywatności](https://mariuszpatek.github.io/code-addict/doodlebody/privacy-policy/).
 
+Możesz też napisać, jeśli uważasz, że hasło lub obrazek w grze jest niestosowne albo że ocena wieku gry jest zła.
+
 Jeśli chcesz zgłosić problem z bezpieczeństwem gry, napisz na ten sam adres i wpisz w temacie „bezpieczeństwo”.
 
 ## Zmiany regulaminu
+**W Quebecu następny akapit nie obowiązuje.** Jeśli tam mieszkasz, zmiana dotyczy tylko kopii gry pobranych po jej opublikowaniu.
+
 Możemy zmienić regulamin, gdy zmieni się prawo, gra albo nasze dane kontaktowe, a także po to, żeby coś wyjaśnić prościej. Nową wersję publikujemy na tej stronie co najmniej 14 dni przed jej wejściem w życie, chyba że prawo wymaga szybszej zmiany. O ważnych zmianach piszemy w opisie aktualizacji w Google Play.
 
 Nowa wersja nie odbiera Ci praw, które już masz, i nie dotyczy reklamacji wysłanych wcześniej. Jeśli się z nią nie zgadzasz, możesz odinstalować grę. Na prośbę wyślemy Ci wcześniejszą wersję.
 
 ## Prawo i spory
-Regulamin podlega prawu polskiemu. Jeśli jesteś konsumentem, zachowujesz też ochronę, którą dają Ci bezwzględnie obowiązujące przepisy kraju, w którym mieszkasz, i możesz iść do sądu w tym kraju.
+**W Quebecu następne zdanie nie obowiązuje.** Regulamin podlega prawu polskiemu. Jeśli jesteś konsumentem, zachowujesz też ochronę, którą dają Ci bezwzględnie obowiązujące przepisy kraju, w którym mieszkasz, i możesz iść do sądu w tym kraju.
 
 Możesz też szukać pomocy poza sądem. W Polsce bezpłatnie pomagają rzecznik konsumentów i Inspekcja Handlowa. W sprawach między krajami Unii pomagają Europejskie Centra Konsumenckie. Jeśli nie uznamy Twojej reklamacji, napiszemy w odpowiedzi, czy zgadzamy się na takie postępowanie.
 

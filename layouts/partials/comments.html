@@ -1,0 +1,5 @@
+{{- /* noTracking = true w nagłówku strony wyłącza Disqus i Google Analytics (strony polityk) */ -}}
+{{- if and .Site.Config.Services.Disqus.Shortname (not .Params.noTracking) -}}
+<hr style="margin-top: 40px; margin-bottom: 40px;" />
+{{ template "_internal/disqus.html" . }}
+{{- end -}}

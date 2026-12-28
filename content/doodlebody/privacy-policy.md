@@ -1,11 +1,13 @@
 +++
 title = 'Polityka prywatności - Doodlebody'
-date = '2026-12-27'
+date = '2026-12-28'
 draft = false
 noComment = true
+noTracking = true
+pageLang = 'pl'
 +++
 
-_Aplikacja „Doodlebody” - Obowiązuje od: 27.12.2026 - Ostatnia aktualizacja: 27.12.2026_
+_Aplikacja „Doodlebody” - Obowiązuje od: 28.12.2026 - Ostatnia aktualizacja: 28.12.2026_
 
 [English version](https://mariuszpatek.github.io/code-addict/doodlebody/privacy-policy-en/) | [Regulamin](https://mariuszpatek.github.io/code-addict/doodlebody/terms/)
 
@@ -19,7 +21,8 @@ Administratorem danych osobowych jest Patek (Mariusz Patek), wydawca aplikacji w
 Mariusz Patek jest też osobą odpowiedzialną za ochronę danych osobowych. W każdej sprawie z tej polityki pisz na ten sam adres.
 
 ## W skrócie
-- Obraz z aparatu jest przetwarzany tylko w Twoim telefonie. Nie wysyłamy go nigdzie, tak samo jak rysunków i filmów.
+- Obraz z aparatu jest przetwarzany tylko w Twoim telefonie. Nie wysyłamy go nigdzie, tak samo jak rysunków, filmów i punktów, które aplikacja mierzy na twarzy, dłoni albo ciele.
+- Przed pierwszą grą ciałem aplikacja mówi, co mierzy, i prosi o zgodę. Zamiast tego możesz rysować palcem.
 - Każda dokończona runda zapisuje się jako film w galerii telefonu. Na filmach z rund z aparatem widać osobę, która rysuje.
 - Raporty awarii (Sentry) i proste statystyki użycia (Aptabase) to dwie osobne zgody. Dopóki się nie zgodzisz, nic nie wysyłamy. Zgodę możesz w każdej chwili cofnąć.
 - W Wielkiej Brytanii nie zbieramy ani raportów, ani statystyk. Tam, gdzie prawo każe aplikacjom sprawdzać wiek, nie zbieramy ich od osób poniżej 18 lat.
@@ -28,14 +31,25 @@ Mariusz Patek jest też osobą odpowiedzialną za ochronę danych osobowych. W k
 ## Aparat
 Gra używa aparatu, żeby śledzić ruch nosa, głowy, dłoni, łokcia, kolana albo stopy. Aparat działa tylko podczas próby i w trakcie rundy. Jest to aparat przedni, a jeśli telefon go nie ma, tylny.
 
-Aplikacja szuka na obrazie punktów, na przykład czubka nosa, ust, końca palca albo kolana, i na ich podstawie rysuje linię. Dzieje się to w telefonie, klatka po klatce. Aplikacja nie rozpoznaje, kim jesteś, nie tworzy wzorca twarzy, nie zapisuje tych punktów i nigdzie ich nie wysyła. Zostaje tylko narysowana linia.
+Aplikacja szuka na obrazie punktów, na przykład czubka nosa, ust, końca palca albo kolana, i na ich podstawie rysuje linię. Dzieje się to w telefonie, klatka po klatce. Aplikacja nie rozpoznaje, kim jesteś, nie tworzy wzorca twarzy, nie zapisuje tych punktów jako danych i nigdzie ich nie wysyła. Zostaje narysowana linia. Na filmie widać też małe kropki i cienką kreskę, które pokazują, gdzie był ołówek i za którym punktem szedł, na przykład za czubkiem nosa.
+
+Przed pierwszą grą ciałem aplikacja pokazuje dwa osobne okna. Pierwsze prosi, żeby zrobić miejsce. Drugie, „Zanim włączymy aparat”, mówi, co aplikacja mierzy, i prosi o zgodę. Dopiero potem Android pyta o dostęp do aparatu. Gdy potwierdzisz okno, więcej się nie pojawi.
 
 Do śledzenia ruchu służy biblioteka Google MediaPipe, która działa w telefonie. Potrafi ona wysyłać do Google własne statystyki użycia, dlatego usunęliśmy z aplikacji element, który za to odpowiada.
 
-W trybie „Palcem” aplikacja nie używa aparatu i nie potrzebuje do niego dostępu.
+W trybie „Palcem” aplikacja nie używa aparatu i nie potrzebuje do niego dostępu. Nie pokazuje też tych dwóch okien.
+
+## Pomiar twarzy, dłoni i ciała (informacja o biometrii)
+Niektóre przepisy, na przykład w Illinois, Teksasie, Waszyngtonie i Kolorado, mają osobne zasady dla skanów geometrii twarzy lub dłoni. Żeby śledzić ruch, aplikacja mierzy w obrazie z aparatu punkty na twarzy, dłoni albo ciele. Nie używamy ich do rozpoznawania osób.
+- **Cel**: tylko rysowanie na ekranie i sprawdzanie, kiedy odrywasz ołówek.
+- **Przechowywanie i usuwanie**: punkty są tylko w pamięci roboczej telefonu, gdy gra działa. Nowe stale zastępują stare i znikają najpóźniej po zamknięciu gry. Nigdy nie zapisujemy ich jako danych. Z tych punktów film w galerii pokazuje tylko ten, który prowadził ołówek, jako małą kropkę.
+- **Udostępnianie**: punkty nie opuszczają telefonu. Nie dostajemy ich, nie sprzedajemy, nie wynajmujemy, nie wymieniamy, nie udostępniamy i na nich nie zarabiamy.
+- **Wybór**: aplikacja prosi o zgodę, zanim pierwszy raz włączy aparat. Zawsze możesz rysować palcem. Jeśli zmienisz zdanie, wybierz tryb „Palcem” albo odbierz aplikacji dostęp do aparatu w ustawieniach telefonu.
+
+Jeśli to się zmieni, najpierw zaktualizujemy tę politykę i poprosimy o zgodę.
 
 ## Filmy i obrazki
-Po zakończeniu rundy aplikacja zapisuje w galerii telefonu, w folderze Movies/Doodlebody, krótki film bez dźwięku. Robi to sama po każdej dokończonej rundzie, także gdy nikt nie zgadł, w obu trybach. W rundzie z aparatem na filmie jest obraz z aparatu, czyli osoba, która rysuje, i to, co jest za nią. W rundzie palcem widać tylko rysunek. Jeśli przerwiesz rundę albo wyjdziesz z aplikacji, zanim runda się skończy, film się nie zapisze.
+Po zakończeniu rundy aplikacja zapisuje w galerii telefonu, w folderze Movies/Doodlebody, krótki film bez dźwięku. Robi to sama po każdej dokończonej rundzie, także gdy nikt nie zgadł, w obu trybach. W rundzie z aparatem na filmie jest obraz z aparatu, czyli osoba, która rysuje, i to, co jest za nią. W rundzie palcem widać tylko rysunek. Jeśli przerwiesz rundę albo wyjdziesz z aplikacji, zanim skończy się runda i krótka plansza z hasłem, film się nie zapisze. Tak samo będzie, gdy telefon nie zdoła nagrać filmu.
 
 Obrazek z wystawą zapisuje się w folderze Pictures/Doodlebody, gdy dotkniesz „Wyślij wystawę”.
 
@@ -85,10 +99,10 @@ W raportach i statystykach nigdy nie ma obrazu z aparatu, śledzonych punktów, 
 ## Sprawdzenie wieku tam, gdzie wymaga tego prawo
 W niektórych miejscach, na przykład w Teksasie, a od stycznia 2027 także w Kalifornii, prawo każe aplikacjom pytać sklep o przedział wieku użytkownika. Po uruchomieniu aplikacja najpierw pyta Google Play w telefonie, czy takie prawo obowiązuje tam, gdzie jesteś. Google Play może przy tym korzystać z internetu. Jeśli takiego prawa nie ma, nie pytamy o Twój wiek.
 
-Jeśli takie prawo obowiązuje, aplikacja pyta Google Play o Twój przedział wieku. Google Play podaje nam tylko przedział, na przykład od 16 do 17 lat albo 18 lat i więcej. Nie dostajemy daty urodzenia, nazwiska ani żadnego dokumentu. Potem:
+Jeśli takie prawo obowiązuje, aplikacja pyta Google Play o Twój przedział wieku. Z odpowiedzi odczytuje tylko przedział, na przykład od 16 do 17 lat albo 18 lat i więcej. Nie dostaje daty urodzenia, nazwiska ani żadnego dokumentu. Potem:
 - **18 lat lub więcej**: aplikacja pyta o raporty awarii i statystyki, tak jak wszystkich.
 - **Mniej niż 18 lat**: gra działa tak samo, ale aplikacja nie pyta, nie pokazuje przełączników i nic nie wysyła. Jeśli była już zgoda, usuwa ją razem z niewysłanymi raportami i identyfikatorem instalacji.
-- **Wiek nieznany albo brak odpowiedzi z Google Play**: aplikacja na razie nic nie wysyła. Próbuje ponownie, gdy wrócisz do gry, łącznie najwyżej trzy razy w czasie jednego uruchomienia, a potem przy następnym uruchomieniu. Jeśli była już zgoda, zostaje zapisana, ale nie działa, dopóki aplikacja nie dostanie odpowiedzi.
+- **Wiek nieznany albo brak odpowiedzi z Google Play**: aplikacja na razie nic nie wysyła. Próbuje ponownie, gdy wrócisz do gry, łącznie najwyżej trzy razy w czasie jednego uruchomienia, a potem przy następnym uruchomieniu. Jeśli była już zgoda, zostaje zapisana, ale nie działa, dopóki aplikacja nie dostanie odpowiedzi. Błędów z tego czasu aplikacja nie wyśle też później.
 
 Aplikacja nigdy nie zapisuje przedziału wieku i nigdzie go nie wysyła: ani do nas, ani do Sentry, ani do Aptabase. W telefonie zostaje tylko decyzja „tak” albo „nie”, czyli czy wolno zapytać o raporty i statystyki, oraz jej data. Decyzja działa najwyżej rok, a potem aplikacja pyta Google Play ponownie. Jeśli wcześniej skończysz 18 lat i chcesz dostać to pytanie, zainstaluj aplikację ponownie.
 
@@ -111,29 +125,39 @@ Gdy aplikacji nie wolno zapytać o zgodę albo jeszcze tego nie wie, pokazuje ty
 Cofnięcie zgody nie wpływa na zgodność z prawem tego, co zostało wysłane wcześniej.
 
 ## Dane zapisywane w telefonie
-Aplikacja pamięta Twoje ustawienia (narzędzie, kolory, grubość linii, wybrane części ciała, utrudnienia, tryb, dźwięk), najlepsze wyniki, to, czy instrukcja była już pokazana, i Twoje dwie odpowiedzi: w sprawie raportów awarii, razem z jej datą, i w sprawie statystyk. Tam, gdzie prawo wymaga sprawdzenia wieku, pamięta też opisaną wyżej decyzję „tak” albo „nie” i jej datę, ale nigdy Twój wiek. Nie dostajemy tych informacji. Aplikacja jest wyłączona z kopii zapasowej Androida w chmurze i z przenoszenia danych na nowy telefon. Odinstalowanie aplikacji usuwa te informacje z telefonu.
+Aplikacja pamięta Twoje ustawienia (narzędzie, kolory, grubość linii, wybrane części ciała, utrudnienia, tryb, dźwięk), najlepsze wyniki, to, czy instrukcja i prośba o zrobienie miejsca były już pokazane, datę zgody na aparat z numerem wersji tamtego tekstu i Twoje dwie odpowiedzi: w sprawie raportów awarii, razem z jej datą (jeśli raporty były przez jakiś czas wstrzymane, zapisuje się data ich wznowienia), i w sprawie statystyk. Razem z tymi dwiema odpowiedziami pamięta numer wersji pytania. Dla każdej z tych dwóch zgód pamięta też datę jej wyrażenia, dopóki nie wyłączysz tego przełącznika. Tam, gdzie prawo wymaga sprawdzenia wieku, pamięta też opisaną wyżej decyzję „tak” albo „nie” i jej datę, ale nigdy Twój wiek. Nie dostajemy tych informacji. Aplikacja jest wyłączona z kopii zapasowej Androida w chmurze i z przenoszenia danych na nowy telefon. Odinstalowanie aplikacji usuwa te informacje z telefonu.
 
 ## Podstawa prawna i cel
 - Twoja zgoda (art. 6 ust. 1 lit. a RODO), także na zapisywanie i odczytywanie informacji w telefonie: raporty awarii i statystyki, żebyśmy mogli znajdować i naprawiać błędy oraz ulepszać grę. Zgoda jest dobrowolna.
 - Nasz uzasadniony interes (art. 6 ust. 1 lit. f RODO), czyli przestrzeganie prawa miejsca, w którym grasz, i niezbieranie danych, których zbierać nie powinniśmy: sprawdzenie wieku i sprawdzenie, czy jesteś w Wielkiej Brytanii. Jedno i drugie robimy tylko w telefonie i nic z tego do nas nie trafia.
-- Nasz uzasadniony interes (art. 6 ust. 1 lit. f RODO), czyli odpowiadanie na wiadomości i skargi: Twój adres i treść wiadomości, jeśli do nas napiszesz.
+- Nasz uzasadniony interes (art. 6 ust. 1 lit. f RODO), czyli odpowiadanie na wiadomości i skargi: Twój adres i treść wiadomości, jeśli do nas napiszesz. Jeśli zgłosisz uraz, tego, co napiszesz o swoim zdrowiu, używamy tylko do załatwienia zgłoszenia, a w razie potrzeby do ustalenia, dochodzenia lub obrony roszczeń (art. 9 ust. 2 lit. f RODO).
+
+Aplikacja prosi też o zgodę, zanim zacznie mierzyć punkty w obrazie z aparatu (zobacz „Pomiar twarzy, dłoni i ciała”). Dzieje się to tylko w telefonie i nie dostajemy tych punktów.
 
 Aplikacja sama rozstrzyga tylko to, czy wolno jej zapytać o raporty i statystyki. Nie zmienia to gry. Nie podejmujemy zautomatyzowanych decyzji, które wywołują wobec Ciebie skutki prawne albo podobnie istotnie na Ciebie wpływają.
 
 ## Komu przekazujemy dane
-Sentry i Aptabase przetwarzają dane w naszym imieniu i tylko po to, żeby świadczyć nam te usługi. Nie sprzedajemy danych osobowych i nie przekazujemy ich reklamodawcom. Jeśli do nas napiszesz, wiadomość dotrze przez Gmail, czyli usługę Google.
+Sentry i Aptabase przetwarzają dane w naszym imieniu, żeby świadczyć nam te usługi. Sentry może też używać danych technicznych, które nikogo nie identyfikują, do ulepszania własnej usługi. Nie sprzedajemy danych osobowych i nie przekazujemy ich reklamodawcom. Jeśli do nas napiszesz, wiadomość dotrze przez Gmail, czyli usługę Google.
 
 Aplikację można pobrać z Google Play. Google przetwarza dane o pobraniach i korzystaniu ze sklepu na zasadach własnej polityki, a nam pokazuje zbiorcze statystyki i dane techniczne o awariach: https://policies.google.com/privacy
 
+Ta strona działa na GitHub Pages. GitHub zapisuje adresy IP odwiedzających ze względów bezpieczeństwa.
+
+## Śledzenie i sygnał „Do Not Track”
+Nie śledzimy Cię w aplikacjach ani na stronach innych firm i nie pozwalamy na to nikomu przez tę aplikację. Dlatego aplikacja działa tak samo bez względu na to, czy przeglądarka lub telefon wysyła sygnał „Do Not Track” albo podobny.
+
 ## Przekazywanie danych poza EOG
-Statystyki są przetwarzane w UE. Raporty awarii są przechowywane w UE, ale Sentry to firma ze Stanów Zjednoczonych i może przetwarzać dane także tam. Google również może tam przetwarzać wiadomości do nas. Podstawą takiego przekazania są Ramy ochrony danych UE-USA (EU-US Data Privacy Framework), a gdy nie mają zastosowania, standardowe klauzule umowne.
+Statystyki są przetwarzane w UE. Raporty awarii są przechowywane w UE, ale Sentry to firma ze Stanów Zjednoczonych i może przetwarzać dane także tam. Google również może tam przetwarzać wiadomości do nas. Podstawą takiego przekazania są Ramy ochrony danych UE-USA (EU-US Data Privacy Framework), a gdy nie mają zastosowania, standardowe klauzule umowne. Możesz poprosić nas o kopię tych klauzul.
 
 Jeśli mieszkasz poza EOG, na przykład w Kanadzie, Australii, Nowej Zelandii albo USA, raporty i statystyki, na które się zgodzisz, opuszczają Twój kraj i są przechowywane w Niemczech.
+
+## Jak chronimy dane
+Raporty i statystyki wysyłamy szyfrowanym połączeniem (HTTPS). Zbieramy jak najmniej danych, a raporty awarii są usuwane najpóźniej po 30 dniach. Po naszej stronie dostęp do raportów i statystyk ma tylko wydawca gry. Sentry i Aptabase przechowują je w naszym imieniu.
 
 ## Jak długo przechowujemy dane
 - Raporty awarii: do 30 dni.
 - Statystyki: do 5 lat, bez danych, które pozwoliłyby nam Cię zidentyfikować.
-- Wiadomości do nas: tak długo, jak trzeba, żeby załatwić sprawę.
+- Wiadomości do nas: tak długo, jak trzeba, żeby załatwić sprawę. Jeśli zgłosisz wypadek lub uraz, dane osobowe z tego zgłoszenia trzymamy najwyżej 5 lat.
 - Obraz z aparatu, rysunki i filmy: nie mamy ich.
 
 ## Usunięcie danych
@@ -149,7 +173,7 @@ Jeśli uważasz, że źle obchodzimy się z danymi osobowymi, napisz na adres pa
 
 Możesz też złożyć skargę do organu ochrony danych. Nas nadzoruje Prezes Urzędu Ochrony Danych Osobowych (uodo.gov.pl). Możesz też zwrócić się do organu tam, gdzie mieszkasz, na przykład:
 - Irlandia: Data Protection Commission (dataprotection.ie),
-- Wielka Brytania: Information Commissioner's Office, ICO (ico.org.uk),
+- Wielka Brytania: Information Commission, ICO (ico.org.uk),
 - Kanada: Office of the Privacy Commissioner, OPC (priv.gc.ca), a w Quebecu Commission d'accès à l'information (cai.gouv.qc.ca),
 - Australia: Office of the Australian Information Commissioner (oaic.gov.au),
 - Nowa Zelandia: Office of the Privacy Commissioner (privacy.org.nz),
@@ -162,10 +186,12 @@ Grę zrobiliśmy dla osób, które mają co najmniej 16 lat, i nie jest skierowa
 
 Wiek ma znaczenie dla danych. Zgódź się na raporty awarii i statystyki tylko wtedy, gdy masz co najmniej 16 lat. Tam, gdzie prawo wymaga sprawdzenia wieku, nie zbieramy ich od nikogo poniżej 18 lat. Nie zbieramy świadomie danych osób, które mają mniej niż 16 lat. Jeśli podejrzewasz, że zgodziło się dziecko, wyłącz przełączniki i napisz do nas, a pomożemy usunąć raporty awarii.
 
+Losowych identyfikatorów instalacji i sesji używamy tylko do szukania błędów i liczenia, jak używana jest gra. Nigdy nie używamy ich do kontaktu, reklam ani tworzenia profilu osoby i nie łączymy ich z innymi danymi.
+
 Jeśli w domu grają z Wami młodsze osoby, najlepiej, żeby grę prowadził ktoś dorosły. Niech też zdecyduje, czy zachować filmy, na których je widać, i czy je komuś wysłać.
 
 ## Zmiany polityki
-Jeśli aplikacja zacznie przetwarzać dane inaczej, zmienimy tę stronę i datę na górze. Gdyby zmiana wykraczała poza Twoją zgodę, aplikacja zapyta ponownie.
+Jeśli aplikacja zacznie przetwarzać dane inaczej, zmienimy tę stronę i datę na górze. Gdyby zmiana wykraczała poza Twoją zgodę, aplikacja zapyta ponownie. Gdy tekst pytania o raporty awarii i statystyki istotnie się zmieni, wcześniejsze odpowiedzi przestają się liczyć. Aplikacja nic wtedy nie wysyła, dopóki nie zgodzisz się na nowo.
 
 ## Kontakt
 patek.android@gmail.com
