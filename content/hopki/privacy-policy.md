@@ -1,5 +1,5 @@
 +++
-title = 'Polityka prywatności aplikacji „Hopki”'
+title = 'Polityka prywatności - Hopki: gry ruchowe dla dzieci'
 date = '2027-01-01'
 draft = false
 noComment = true

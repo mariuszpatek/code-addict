@@ -1,5 +1,5 @@
 +++
-title = 'Privacy Policy for the "Hopki" app'
+title = 'Privacy Policy - Hopki: Motion Games for Kids'
 date = '2027-01-01'
 draft = false
 noComment = true
